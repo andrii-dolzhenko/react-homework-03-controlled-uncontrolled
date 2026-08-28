@@ -4,7 +4,7 @@
 
 ATMOS is a responsive React weather and city-context application built for Homework 03. It demonstrates controlled and uncontrolled forms, a mount-time server request with explicit request states, component separation, accessible interaction, and browser-tested responsive behavior.
 
-The Home search field starts empty. An internal fallback location is used only for the initial `useEffect` weather request and does not prefill the search input.
+The Home search field starts empty. Kharkiv is used only as the internal fallback location for the mount-time `useEffect` weather request and does not prefill the search input.
 
 ## Homework Requirements
 
@@ -18,7 +18,6 @@ The Home search field starts empty. An internal fallback location is used only f
 - Separate loading, success, and error states.
 - Task-oriented components stored in separate files.
 - Automated component tests and manual browser acceptance checks.
-- Deployment is an assignment requirement, but this local version has not been deployed yet.
 
 The weather dashboard, multilingual geocoding, Wikipedia context, video scene, shared Home/Search transition, and responsive polish are additional ATMOS features. They do not replace the controlled/uncontrolled and `useEffect` requirements.
 
@@ -154,12 +153,14 @@ Latest local gate on August 28, 2026:
 
 These validation results were produced after the final local credits and semantic-markup changes.
 
-## Deployment
+## Live Demo
 
-- GitHub Pages: Not deployed yet
-- Vercel: Not deployed yet
+- [Vercel — primary demo](https://react-homework-03-controlled-uncont.vercel.app/)
+- [GitHub Pages — backup demo](https://andrii-dolzhenko.github.io/react-homework-03-controlled-uncontrolled/)
 
-No live URL is available yet.
+## Repository
+
+https://github.com/andrii-dolzhenko/react-homework-03-controlled-uncontrolled
 
 ## Asset Credits
 
