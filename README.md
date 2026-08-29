@@ -134,26 +134,26 @@ npm run preview
 
 ## Available Scripts
 
-| Command | Purpose |
-| --- | --- |
-| `npm run dev` | Start the Vite development server |
-| `npm run test` | Run the Vitest suite once |
-| `npm run lint` | Run Oxlint |
-| `npm run build` | Create the production build in `dist/` |
-| `npm run preview` | Preview the production build locally |
+| Command           | Purpose                                |
+| ----------------- | -------------------------------------- |
+| `npm run dev`     | Start the Vite development server      |
+| `npm run test`    | Run the Vitest suite once              |
+| `npm run lint`    | Run Oxlint                             |
+| `npm run build`   | Create the production build in `dist/` |
+| `npm run preview` | Preview the production build locally   |
 
 ## Tests and Validation
 
-Latest local gate on August 28, 2026:
+Latest local gate on August 29, 2026:
 
 - Tests: 7 test files, 66 tests passed.
 - Lint: Oxlint passed with no reported errors.
-- Build: Vite passed; 39 modules transformed.
+- Build: Vite passed; 42 modules transformed.
 - Browser: Chrome acceptance checks completed for the listed desktop, tablet, and mobile viewports.
 - HTML validation: Nu HTML Checker passed with 0 errors, 0 warnings, and 0 trailing-slash information messages.
 - CSS validation: W3C CSS Validator passed the production stylesheet with 0 errors and 0 warnings.
 
-These validation results were produced after the final local credits and semantic-markup changes.
+These validation results were reconfirmed after the final component-file refactor.
 
 ## Live Demo
 
@@ -168,10 +168,10 @@ https://github.com/andrii-dolzhenko/react-homework-03-controlled-uncontrolled
 
 ATMOS uses processed and optimized versions of the original videos listed below. The original 4K source files are not included in this repository.
 
-| Asset | Creator | Source | License |
-| --- | --- | --- | --- |
+| Asset            | Creator           | Source                                                                                                                          | License                                                                                      |
+| ---------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | Star-field video | Patchakorn Phomin | [Vecteezy](https://www.vecteezy.com/video/34968452-abstract-background-traveling-through-star-fields-in-space-star-burst-light) | [Vecteezy Free License](https://www.vecteezy.com/licensing-agreement) — attribution required |
-| Meadow video | ChristianBodhi | [Pixabay](https://pixabay.com/videos/flowers-meadow-field-sky-clouds-68323/) | [Pixabay Content License](https://pixabay.com/service/license-summary/) |
+| Meadow video     | ChristianBodhi    | [Pixabay](https://pixabay.com/videos/flowers-meadow-field-sky-clouds-68323/)                                                    | [Pixabay Content License](https://pixabay.com/service/license-summary/)                      |
 
 ## Author
 
