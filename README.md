@@ -105,6 +105,8 @@ App
 └── Footer
 ```
 
+`HomeScene`, `SearchRequestError`, and `Footer` are implemented as separate component files under `src/components/`; `App.jsx` remains responsible for application state, request orchestration, and screen transitions.
+
 ## Technologies
 
 - React `19.2.x` and React DOM `19.2.x`
